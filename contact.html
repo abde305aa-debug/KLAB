@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا</title>
+<link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-form { max-width: 600px; margin: 50px auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(201, 221, 241); }
+        input, select, textarea { width: 100%; padding: 12px; margin: 15px 0; border: 1px solid #ddd; border-radius: 8px; }
+        button#submitBtn { background: #f1c9c9; color: white; border: none; padding: 15px; width: 100%; border-radius: 8px; font-weight: bold; cursor: pointer; }
+@media (max-width:768px){
+.contact-form{
+margin:20px;
+padding:25px;
+}
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Loving Homes  </a>
+        <ul class="nav-links">
+          <li><a href="index.html" data-key="home" data-title-key="homeTooltip" title="العودة للرئيسية">الرئيسية</a></li>
+          <li><a href="services.html" data-key="services" data-title-key="servicesTooltip" title="تعرف على ما نقدمه">الخدمات</a></li>
+          <li><a href="packages.html" data-key="packages" data-title-key="packagesTooltip" title="اختر الباقة المناسبة">الحزم</a></li>
+          <li><a href="video.html" data-key="video" data-title-key="videoTooltip">الفيديو</a></li>
+          <li><a href="about.html" data-key="about" data-title-key="aboutTooltip" title="من نحن ورؤيتنا">من نحن</a></li>
+          <li><a href="tips.html" data-key="tips" data-title-key="tipsTooltip" title="نصائح عامة للعناية بالكلاب">نصائح عامة</a></li>
+          <li><a href="contact.html" data-key="contact" data-title-key="contactTooltip" title="تواصل معنا للحجز">الحجز</a></li>
+          <li><button id="lang-btn">English</button></li>
+        </ul>
+    </nav>
+    <div class="contact-form">
+        <h2 id="contactTitle" data-key="contactTitle" style="text-align: center; color: #f1c9c9;">طلب معلومات أو حجز</h2>
+        <form id="bookForm">
+            <input type="text" id="nameInput" data-key="nameInput" placeholder="اسمك الكامل" required>
+            <input type="email" id="emailInput" data-key="emailInput" placeholder="البريد الإلكتروني" required>
+            <select id="packageSelect">
+                <option id="selectDefault" data-key="selectDefault">اختر الحزمة</option>
+                <option id="packClassic" data-key="packClassic">الكلاسيكية</option>
+                <option value="daily" data-key="packageDaily">اليومية</option>
+                <option id="packPremium" data-key="packPremium">المميزة</option>
+                <option id="packCustom" data-key="packCustom">المخصصة</option>
+            </select>
+            <textarea rows="5" id="queryInput" data-key="queryInput" placeholder="اكتب استفسارك هنا لمساعدتك بشأن الحزم؟"></textarea>
+            <button type="submit" id="submitBtn" data-key="submitBtn">ارسال الطلب</button>
+        </form>
+        <div style="text-align:center; margin-top:20px;">
+            <p id="followText" data-key="followText" style="margin-bottom:10px; font-weight:bold;">تابعنا على:</p>
+            <a href="https://www.instagram.com/loving__homes/?hl=ar" target="_blank" style="margin: 0 10px; text-decoration:none;">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="40" alt="Instagram">
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61561643834594&locale=ar_AR" target="_blank" style="margin: 0 10px; text-decoration:none;">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="40" alt="Facebook">
+            </a>
+        </div>
+    </div>
+    <footer>
+        <p data-key="footer">جميع الحقوق محفوظة &copy; 2026 لوفينغ هومز</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

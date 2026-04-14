@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الحزم والاسعار</title>
+<link rel="stylesheet" href="css/style.css">
+    <style>
+        .packages-wrap { display: flex; justify-content: center; flex-wrap: wrap; gap: 25px; padding: 50px 5%; }
+        .p-box { width: 300px; background: white; border-radius: 20px; overflow: hidden; border: 1px solid #ddd; text-align: center; }
+        .p-box img { width: 100%; height: 180px; object-fit: cover; }
+        .p-box h2 { padding: 15px; background: #74a5d2; color: #f1c9c9; margin: 0; }
+        .p-desc { padding: 20px; font-size: 15px; line-height: 1.6; }
+@media (max-width:768px){
+.packages-wrap{
+flex-direction:column;
+align-items:center;
+}
+.p-box{
+width:90%;
+}
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Loving Homes  </a>
+        <ul class="nav-links">
+         <li><a href="index.html" data-key="home" data-title-key="homeTooltip" title="العودة للرئيسية">الرئيسية</a></li>
+         <li><a href="services.html" data-key="services" data-title-key="servicesTooltip" title="تعرف على ما نقدمه">الخدمات</a></li>
+         <li><a href="packages.html" data-key="packages" data-title-key="packagesTooltip" title="اختر الباقة المناسبة">الحزم</a></li>
+         <li><a href="video.html" data-key="video" data-title-key="videoTooltip">الفيديو</a></li>
+         <li><a href="about.html" data-key="about" data-title-key="aboutTooltip" title="من نحن ورؤيتنا">من نحن</a></li>
+         <li><a href="tips.html" data-key="tips" data-title-key="tipsTooltip" title="نصائح عامة للعناية بالكلاب">نصائح عامة</a></li>
+         <li><a href="contact.html" data-key="contact" data-title-key="contactTooltip" title="تواصل معنا للحجز">الحجز</a></li>
+          <li><button id="lang-btn">English</button></li>
+            
+        </ul>
+    </nav>
+    <div class="packages-wrap">
+        <div class="p-box">
+            <img src="">
+            <h2 id="pack1Title" data-key="pack1Title">المميزة </h2>
+            <div class="p-desc" id="pack1Desc" data-key="pack1Desc">تتضمن 4 أنشطة يومي مساحة عشب خاص، وتحديثات وصور فورية تصلك على هاتفك طوال اليوم لمتابعة سعادة كلبك.</div>
+        </div>
+        <div class="p-box">
+            <img src="C:\Users\user\Desktop\unit6_abdelrahman_alhmoud\الصور او الفيديوهات المستخدمه في الموقع الخاص بي\صورة 9.jpg">
+            <h2 id="pack2Title" data-key="pack2Title">الكلاسيكية</h2>
+            <div class="p-desc" id="pack2Desc" data-key="pack2Desc">خيار مثالي يتضمن 3 تمشيات الدخول الى حظيرة اللعب الداخليةومنطقة استرخاء هادئة وجلسة حلاقة مجانيةاسبوعياً</div>
+        </div>
+        <div class="p-box">
+            <img src="C:\Users\user\Desktop\unit6_abdelrahman_alhmoud\الصور او الفيديوهات المستخدمه في الموقع الخاص بي\صورة8.jpg">
+            <h2 id="pack3Title" data-key="pack3Title">الحزمة اليومية</h2>
+            <div class="p-desc" id="pack3Desc" data-key="pack3Desc">مخصصة للزيارات القصيرة تشمل تمشيتين يوميا مسار الرشاقة لتعزيز المهارات واللعب في حفر الرمل الامن</div>
+        </div>
+        <div class="p-box">
+            <img src="C:\Users\user\Desktop\unit6_abdelrahman_alhmoud\الصور او الفيديوهات المستخدمه في الموقع الخاص بي\صورة3.webp">
+            <h2 id="pack4Title" data-key="pack4Title">الحزمة المخصصة</h2>
+            <div class="p-desc" id="pack4Desc" data-key="pack4Desc">للاقامات الطويلة او الكلاب التي تحتاج رعاية طبية خاص، نقوم بتفصيل الخدمات حسب احتياج كلبك الدقيق بالتشاور معك</div>
+        </div>
+    </div>
+    <footer>
+        <p data-key="footer">جميع الحقوق محفوظة &copy; 2026 لوفينغ هومز</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدماتنا المتميزة</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; padding: 50px 8%; }
+        .s-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(201, 221, 241); }
+        .s-card img { width: 100%; height: 300px; object-fit: cover; }
+        .s-info { padding: 25px; text-align: center; }
+        .s-info h3 { color: #f1c9c9; margin-bottom: 10px; }
+@media (max-width: 768px){
+.services-grid{
+grid-template-columns:1fr;
+}
+}
+    </style>
+    
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Loving Homes  </a>
+        <ul class="nav-links">
+          <li><a href="index.html" data-key="home" data-title-key="homeTooltip" title="العودة للرئيسية">الرئيسية</a></li>
+          <li><a href="services.html" data-key="services" data-title-key="servicesTooltip" title="تعرف على ما نقدمه">الخدمات</a></li>
+          <li><a href="packages.html" data-key="packages" data-title-key="packagesTooltip" title="اختر الباقة المناسبة">الحزم</a></li>
+          <li><a href="video.html" data-key="video" data-title-key="videoTooltip">الفيديو</a></li>
+          <li><a href="about.html" data-key="about" data-title-key="aboutTooltip" title="من نحن ورؤيتنا">من نحن</a></li>
+          <li><a href="tips.html" data-key="tips" data-title-key="tipsTooltip" title="نصائح عامة للعناية بالكلاب">نصائح عامة</a></li>
+          <li><a href="contact.html" data-key="contact" data-title-key="contactTooltip" title="تواصل معنا للحجز">الحجز</a></li>
+          <li><button id="lang-btn">English</button></li>
+        </ul>
+    </nav>
+
+    <div class="services-grid">
+        <div class="s-card">
+            <img src="C:\Users\user\Desktop\unit6_abdelrahman_alhmoud\الصور او الفيديوهات المستخدمه في الموقع الخاص بي\صوره4.webp">
+            <div class="s-info">
+                <h3 id="service1Title" data-key="service1Title">صالة الحلاقة والمنتجع</h3>
+                <p id="service1Desc" data-key="service1Desc">نقدم جلسات تنظيف وقص شعر احترافية باستخدام أفضل المنتجات العالمية لضمان راحة وجمال حيوانك الأليف.</p>
+            </div>
+        </div>
+        <div class="s-card">
+            <img src="C:\Users\user\Desktop\unit6_abdelrahman_alhmoud\الصور او الفيديوهات المستخدمه في الموقع الخاص بي\صورة 4.jpg">
+            <div class="s-info">
+                <h3 id="service2Title" data-key="service2Title">خدمة التوصيل من "من والى المكان"</h3>
+                <p id="service2Desc" data-key="service2Desc">رحلات استكشافية يومية في الطبيعة الخلابة لتفريغ طاقة الكلب وتعزيز صحته النفسية والبدنية تحت إشراف متخصصين.</p>
+            </div>
+        </div>
+        <div class="s-card">
+            <img src="C:\Users\user\Desktop\unit6_abdelrahman_alhmoud\الصور او الفيديوهات المستخدمه في الموقع الخاص بي\صورة2.webp">
+            <div class="s-info">
+                <h3 id="service3Title" data-key="service3Title">مرافق تدفئة وتبريد تحت الأرضية</h3>
+                <p id="service3Desc" data-key="service3Desc">غرف نوم فاخرة مجهزة بأنظمة تحكم حراري ذكية وتلفزيون لضمان شعور كلبك وكأنه في منزله تماماً.</p>
+            </div>
+        </div>
+        <div class="s-card">
+            <img src="C:\Users\user\Desktop\unit6_abdelrahman_alhmoud\الصور او الفيديوهات المستخدمه في الموقع الخاص بي\صورة 10.webp">
+            <div class="s-info">
+                <h3 id="service4Title" data-key="service4Title">رعاية بيطرية 24 ساعة</h3>
+                <p id="service4Desc" data-key="service4Desc">فريق طبي متكامل متاح على مدار الساعة للتعامل مع أي حالات طارئة وضمان سلامة جميع النزلاء في كل وقت.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p data-key="footer">جميع الحقوق محفوظة &copy; 2026 لوفينغ هومز</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

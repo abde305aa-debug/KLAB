@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-key="videoPageTitle">فيديو تعريفي - Loving Homes</title>
+<link rel="stylesheet" href="css/style.css">
+    <style>
+        .video-section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(140, 183, 225, 0.2);
+            text-align: center;
+        }
+        .video-section h2 {
+            color: #8cb7e1;
+            margin-bottom: 25px;
+            font-size: 2.2rem;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; 
+            height: 0;
+            overflow: hidden;
+            border-radius: 15px;
+            background: #000;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            border: none;
+        }
+        .video-info {
+            margin-top: 30px;
+            text-align: right;
+            padding: 0 15px;
+        }
+        .video-info p {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Loving Homes </a>
+        <ul class="nav-links">
+          <li><a href="index.html" data-key="home" data-title-key="homeTooltip">الرئيسية</a></li>
+          <li><a href="services.html" data-key="services" data-title-key="servicesTooltip">الخدمات</a></li>
+          <li><a href="packages.html" data-key="packages" data-title-key="packagesTooltip">الحزم</a></li>
+          <li><a href="video.html" data-key="video" data-title-key="videoTooltip">فيديو تعريفي</a></li>
+          <li><a href="about.html" data-key="about" data-title-key="aboutTooltip">من نحن</a></li>
+          <li><a href="tips.html" data-key="tips" data-title-key="tipsTooltip">نصائح عامة</a></li>
+          <li><a href="contact.html" data-key="contact" data-title-key="contactTooltip">الحجز</a></li>
+          <li><button id="lang-btn">English</button></li>
+        </ul>
+    </nav>
+
+  <div class="video-section">
+    <h2 data-key="videoMainTitle">كل ما تود معرفته عن رعاية الكلاب</h2>
+    <div class="video-container" style="width: 100%; max-width: 800px; margin: auto;">
+        <video controls style="width: 100%; height: auto;">
+            <source src="video.mp4" type="video/mp4">
+            متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+    </div>
+    <div class="video-info">
+        <p data-key="videoDescription">
+            يوفر هذا الفيديو معلومات قيمة حول كيفية التحضير لاستقبال كلب جديد في منزلك واهم التجهيزات والرعاية التي يحتاجها ليعيش حياة سعيدة وصحية
+        </p>
+    </div>
+</div>
+
+    <footer>
+        <p data-key="footer">جميع الحقوق محفوظة &copy; 2026 لوفينغ هومز</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
